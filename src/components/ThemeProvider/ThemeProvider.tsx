@@ -1,12 +1,11 @@
-"use client";
+'use client';
 
-import { ThemeProvider as ThemeProviderComponent } from "next-themes";
-import React from "react";
+import { ThemeProvider as ThemeProviderComponent } from 'next-themes';
 
 export function ThemeProvider({
-  children,
+    children,
 }: {
-  children: Readonly<React.ReactNode>;
+    children: Readonly<React.ReactNode>;
 }) {
-  return <ThemeProviderComponent>{children}</ThemeProviderComponent>;
+    return <ThemeProviderComponent>{children}</ThemeProviderComponent>;
 }
